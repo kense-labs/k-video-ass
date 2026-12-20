@@ -1,7 +1,7 @@
 namespace video_ass;
 
 import std;
-import .internal.core;
+import .internal.video_ass_core;
 
 struct AssStyleSpec {
     play_res_x: i64 = 1920,
@@ -39,7 +39,7 @@ fn read_styles(req: AssStyleSpec&) -> AssStyle {
     return AssStyle {
         ok:                     true,
         rc:                     0,
-        top_aligned:            core::is_top_aligned(req.alignment),
+        top_aligned:            video_ass_core::is_top_aligned(req.alignment),
         scaled_height_permille: (req.font_size * 1000) / req.play_res_y,
     };
 }
