@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `1155fac3fa5d4a94fb0b721bf0ac767997242f36`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `8e97f547981984bcf57a98947c3a1303b17e941f`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为纯 K ASS (Advanced SubStation Alpha) 样式字幕脚本校验器，核对 PlayRes 分辨率、九宫格对齐(1..9)与正字号。
 - [独立判据及枚举](model.k) 生成 8 个观察值，期望为真的有 2 个，为假的有 6 个。
 - 输入边界为PlayRes 分辨率、九宫格对齐码(0..10)与字号(0/48)共 24 组 ASS 样式验证。
