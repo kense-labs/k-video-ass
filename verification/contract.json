@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K ASS (Advanced SubStation Alpha) 样式字幕脚本校验器，核对 PlayRes 分辨率、九宫格对齐(1..9)与正字号。",
+  "domain": "PlayRes 分辨率、九宫格对齐码(0..10)与字号(0/48)共 24 组 ASS 样式验证。",
+  "mutant": [
+    "    if req.alignment < 1 || req.alignment > 9 {",
+    "    if req.alignment < 0 || req.alignment > 9 {"
+  ]
+}
