@@ -1,6 +1,6 @@
 # k-video-ass
 
-K1599 · 样式字幕 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1599 · 样式字幕 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K ASS (Advanced SubStation Alpha) 样式字幕脚本校验器，核对 PlayRes 分辨率、九宫格对齐(1..9)与正字号。
 
@@ -11,7 +11,7 @@ K1599 · 样式字幕 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import video_ass;`：
 
 ```sh
-k add kense-labs/k-video-ass --version "^0.1.0"
+k add kense-labs/k-video-ass --version "^0.1.1"
 k lock
 k audit
 ```
