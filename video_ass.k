@@ -18,7 +18,7 @@ struct AssStyle {
     scaled_height_permille: i64  = 0,
 }
 
-fn ass_diagnostic(rc: i64) -> const u8[:] {
+inline fn ass_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_play_resolution"; }
     if rc == 2 { return "invalid_font_or_outline"; }
@@ -26,7 +26,7 @@ fn ass_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn read_styles(req: AssStyleSpec&) -> AssStyle {
+inline fn read_styles(req: AssStyleSpec&) -> AssStyle {
     if req.play_res_x <= 0 || req.play_res_y <= 0 {
         return AssStyle { ok: false, rc: 1, .. };
     }
